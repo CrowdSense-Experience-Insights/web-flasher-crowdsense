@@ -38,3 +38,12 @@ Thank you for using and supporting the Meshtastic Web Flasher.
 ## Stats
 
 ![Alt](https://repobeats.axiom.co/api/embed/b5590d57a9c3443c86121c36ded22aeb28f709d2.svg "Repobeats analytics image")
+
+<!-- artefact-standard:start -->
+<!-- Generated from the central standard. Edits here are overwritten. -->
+## Brand, specs and agents
+
+- Brand: [`BRAND.md`](BRAND.md) (CrowdSense)
+- Agent instructions: [`AGENTS.md`](AGENTS.md), the same rules for every coding agent
+- Specs: [Spec Kit](https://github.github.com/spec-kit/), checked against [`.specify/memory/constitution.md`](.specify/memory/constitution.md)
+<!-- artefact-standard:end -->
