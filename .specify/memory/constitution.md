@@ -1,6 +1,6 @@
 # CrowdSense Web Flasher Constitution
 
-This is the CrowdSense first-party fork of the Meshtastic Web Flasher (Nuxt 3 / Vue 3, GPL-3.0-only). It is a thin constitution: the repo has no CLAUDE.md or AGENTS.md. These rules come from `.github/copilot-instructions.md`, `MODIFICATIONS.md`, the PR template and the protected-files workflows.
+This is the CrowdSense first-party fork of the Meshtastic Web Flasher (Nuxt 3 / Vue 3, GPL-3.0-only). It is a thin constitution: the repo has no repo-specific agent rules (`AGENTS.md` holds only the shared standard block). These rules come from `.github/copilot-instructions.md`, `MODIFICATIONS.md`, the PR template and the protected-files workflows.
 
 ## Core Principles
 
@@ -29,8 +29,15 @@ Keep code lint-clean (`pnpm lint`) and cover changes with Vitest (`pnpm test:run
 
 _Source: .github/copilot-instructions.md "Testing & quality"; package.json scripts_
 
+<!-- artefact-standard:start -->
+### Brand (standard for every repo)
+User-facing work (copy, UI, email, decks, documents) follows [`BRAND.md`](../../BRAND.md). Where `BRAND.md` lists an open conflict that the work touches, the plan names the conflict and asks; it does not pick a side.
+
+_Source: BRAND.md, a copy of the central brand guide_
+<!-- artefact-standard:end -->
+
 ## Governance
 
-This constitution is amended by a pull request that edits this file. The PR bumps the version: MAJOR for removing or redefining a principle, MINOR for adding a principle or materially expanding one, PATCH for wording fixes. Reviewers check each plan and PR against these principles. Runtime guidance: `.github/copilot-instructions.md` and `MODIFICATIONS.md`. The fork policy itself sits in the CLAUDE.md of the parent meta-repo, `pulse-crowdsense-events`.
+This constitution is amended by a pull request that edits this file. The PR bumps the version: MAJOR for removing or redefining a principle, MINOR for adding a principle or materially expanding one, PATCH for wording fixes. Reviewers check each plan and PR against these principles. Runtime guidance: `.github/copilot-instructions.md` and `MODIFICATIONS.md`. The fork policy itself sits in the AGENTS.md of the parent meta-repo, `pulse-crowdsense-events`.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-01 | **Last Amended**: 2026-12-01
+**Version**: 1.1.0 | **Ratified**: 2026-12-01 | **Last Amended**: 2026-12-01
