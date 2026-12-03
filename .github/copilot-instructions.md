@@ -41,11 +41,10 @@ These guidelines help keep contributions consistent in this project.
 
 ## Design Standards
 
-This is a **first-party CrowdSense fork**. UI must follow the CrowdSense P3 brand —
-`pulse-dashboard/DESIGN.md` and `docs/architecture/P3_UNIFIED_BRAND.md` in the
-meta-repo — which supersedes the upstream [Meshtastic Client Design Standards](https://raw.githubusercontent.com/meshtastic/design/refs/heads/master/standards/meshtastic_design_standards_latest.md)
+This is a **first-party CrowdSense fork**. UI follows the CrowdSense brand guide in
+[`BRAND.md`](../BRAND.md) (with [`AGENTS.md`](../AGENTS.md)), which supersedes the upstream [Meshtastic Client Design Standards](https://raw.githubusercontent.com/meshtastic/design/refs/heads/master/standards/meshtastic_design_standards_latest.md)
 for anything brand-related (colour, logo, app name). Consult the upstream standards
-only for interaction patterns the P3 docs don't cover.
+only for interaction patterns BRAND.md does not cover. The logo is the three-bar mark.
 
 ### Brand Colors
 
@@ -53,7 +52,7 @@ Primary/Foreground color:
 - `#2C2D3C` — available as `neutral-800` in Tailwind
 
 Secondary/Background/Accent color:
-- `#58A6FF` — **Pulse Blue** (CrowdSense P3 brand) — available as `meshtastic` / `meshtastic-300` in Tailwind
+- `#58A6FF` — **Pulse Blue** (CrowdSense dark-mode accent) — available as `meshtastic` / `meshtastic-300` in Tailwind
 
 > **Fork note.** This is a first-party CrowdSense fork of `meshtastic/web-flasher`.
 > The accent is Pulse Blue, not Meshtastic green. The Tailwind key is still named
